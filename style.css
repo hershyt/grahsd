@@ -1,0 +1,62 @@
+html, body{
+    text-align: center;
+    font-family: "Courier New", Courier, Monospace;
+    font-size: 16px;
+    font-style: normal;
+    background-color: rgb(223, 211, 193);
+}
+
+p{
+    text-align: center;
+    word-spacing: 1vw; /*1vw meands 1pixel*/
+    letter-spacing: 0.25em;/*2em means 2 times the size of the current font */
+    line-height:1em;
+    color:rgb(23, 23, 95);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', Verdana, Tahoma, sans-serif;
+    font-size: 15px;
+    font-style: italic;
+}
+
+#images p{
+font-family: 'Times New Roman', Times, serif;
+font-size: 12px;
+font-style: italic;
+text-align: center;
+}
+
+#images img{
+    width: 25%;
+    }
+
+#processing p{
+font-family: 'Times New Roman', Times, serif;
+font-size: 20px;
+font-style: italic;
+color:rgb(4, 34, 61);
+padding:10px;
+border:2px solid rgb(136, 180, 255);
+margin: 20px;
+/*background-color: bisque;*/
+background-image: url(bg3.png);
+background-size:cover;
+height: 25px;
+overflow: auto;
+}
+#processing a :hover{
+    color:brown;
+}
+
+img{
+    padding:10px;
+    border:2px dotted rgb(255, 116, 204);
+    margin: 20px;
+}
+
+#videos video{
+    padding: 10px;
+    border: 5px solid rgb(255, 0, 93);
+    background-color:rgb(20, 16, 34);
+    display: block;
+    margin: auto;
+    width: 50%;
+}

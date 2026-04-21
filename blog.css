@@ -1,0 +1,39 @@
+html, body{
+    background-color: rgb(243, 238, 231);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: left;
+}
+
+a :hover{
+    color: rgb(253, 97, 102);
+}
+
+p{
+    text-align: center;
+    word-spacing: 0.5vw; /*1vw meands 1pixel*/
+    letter-spacing: 0.05em;/*2em means 2 times the size of the current font */
+    line-height:1.5em;
+    color: rgb(13, 13, 78);
+}
+
+#moons{
+    text-align: center;
+}
+
+#moons a:hover{
+    color: rgb(52, 255, 231);
+}
+
+#moons img{
+    padding:10px;
+    border:2px dotted rgb(255, 116, 204);
+    margin-left:20px;
+}
+
+#images{
+    text-align: center;
+}
+
+#images img{
+     border: dotted rgb(4, 4, 53);
+}

@@ -1,0 +1,5 @@
+html, body{
+    background-image: url(full.jpg);
+    background-size: cover;
+    color: aliceblue;
+}
